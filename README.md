@@ -3,12 +3,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 30 September 2026 - To: 30 October 2026
+From: 28 November 2026 - To: 28 December 2026
 
-Total Time: 45 hrs 53 mins
+Total Time: 33 hrs 9 mins
 
-Markdown               11 hrs 12 mins        ██████░░░░░░░░░░░░░░░░░░░   24.42 %
-Go                     5 hrs 53 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   12.84 %
+Go                     6 hrs 57 mins         █████▒░░░░░░░░░░░░░░░░░░░   21.00 %
+Markdown               6 hrs 50 mins         █████░░░░░░░░░░░░░░░░░░░░   20.62 %
+Text                   3 hrs 40 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   11.09 %
 ```
 
 <!--END_SECTION:waka-->
